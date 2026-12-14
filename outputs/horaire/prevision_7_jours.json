@@ -1,0 +1,512 @@
+{
+  "mode": "future",
+  "horizon": "7d",
+  "origin": "2016-05-27 18:00:00",
+  "model": "LinearRegression",
+  "deployment": {
+    "train_start": "2016-01-12 18:00:00",
+    "train_end": "2016-05-27 18:00:00",
+    "train_rows": 137,
+    "features": [
+      "weekday_sin",
+      "weekday_cos"
+    ]
+  },
+  "unit": "kWh / 24 h",
+  "resolution": "day",
+  "method": "daily_calendar",
+  "predictions": [
+    {
+      "target": "2016-05-28 18:00:00",
+      "predicted": 15.105933592891951
+    },
+    {
+      "target": "2016-05-29 18:00:00",
+      "predicted": 14.920150076897873
+    },
+    {
+      "target": "2016-05-30 18:00:00",
+      "predicted": 14.10467881265269
+    },
+    {
+      "target": "2016-05-31 18:00:00",
+      "predicted": 13.273586294715328
+    },
+    {
+      "target": "2016-06-01 18:00:00",
+      "predicted": 13.052702140290426
+    },
+    {
+      "target": "2016-06-02 18:00:00",
+      "predicted": 13.608356622875558
+    },
+    {
+      "target": "2016-06-03 18:00:00",
+      "predicted": 14.522130583798301
+    }
+  ],
+  "history": [
+    {
+      "target": "2016-05-14 18:00:00",
+      "actual": 16.32
+    },
+    {
+      "target": "2016-05-15 18:00:00",
+      "actual": 12.92
+    },
+    {
+      "target": "2016-05-16 18:00:00",
+      "actual": 16.29
+    },
+    {
+      "target": "2016-05-17 18:00:00",
+      "actual": 9.46
+    },
+    {
+      "target": "2016-05-18 18:00:00",
+      "actual": 10.51
+    },
+    {
+      "target": "2016-05-19 18:00:00",
+      "actual": 11.46
+    },
+    {
+      "target": "2016-05-20 18:00:00",
+      "actual": 10.05
+    },
+    {
+      "target": "2016-05-21 18:00:00",
+      "actual": 21.49
+    },
+    {
+      "target": "2016-05-22 18:00:00",
+      "actual": 16.59
+    },
+    {
+      "target": "2016-05-23 18:00:00",
+      "actual": 12.12
+    },
+    {
+      "target": "2016-05-24 18:00:00",
+      "actual": 13.86
+    },
+    {
+      "target": "2016-05-25 18:00:00",
+      "actual": 11.47
+    },
+    {
+      "target": "2016-05-26 18:00:00",
+      "actual": 20.58
+    },
+    {
+      "target": "2016-05-27 18:00:00",
+      "actual": 19.12
+    }
+  ],
+  "total_kwh": 98.58753812412213,
+  "last_observed": 1400.0,
+  "evaluation": {
+    "folds": [
+      {
+        "origin": "2016-03-07 18:00:00",
+        "train_start": "2016-01-12 18:00:00",
+        "train_end": "2016-03-07 18:00:00",
+        "test_start": "2016-03-08 18:00:00",
+        "test_end": "2016-03-14 18:00:00",
+        "train_rows": 56,
+        "regression": {
+          "rmse": 3.4896498699837384,
+          "mae": 2.7923701528550566,
+          "r2": 0.11376825018817793
+        },
+        "baseline": {
+          "rmse": 1.3382291070131236,
+          "mae": 1.1885714285714286,
+          "r2": 0.8696699568992405
+        },
+        "comparison_baselines": {
+          "persistance": {
+            "rmse": 10.193602335358614,
+            "mae": 9.495714285714287,
+            "r2": -6.562039993702716
+          },
+          "semaine_precedente": {
+            "rmse": 1.3382291070131236,
+            "mae": 1.1885714285714286,
+            "r2": 0.8696699568992405
+          },
+          "moyenne_24_derniere_mesures": {
+            "rmse": 3.729059013476733,
+            "mae": 2.81172619047619,
+            "r2": -0.012003717735489028
+          }
+        }
+      },
+      {
+        "origin": "2016-04-13 18:00:00",
+        "train_start": "2016-01-12 18:00:00",
+        "train_end": "2016-04-13 18:00:00",
+        "test_start": "2016-04-14 18:00:00",
+        "test_end": "2016-04-20 18:00:00",
+        "train_rows": 93,
+        "regression": {
+          "rmse": 4.084667503777215,
+          "mae": 3.505676569363177,
+          "r2": -0.18388897140514082
+        },
+        "baseline": {
+          "rmse": 3.5884238481937607,
+          "mae": 2.861428571428572,
+          "r2": 0.08629705886015793
+        },
+        "comparison_baselines": {
+          "persistance": {
+            "rmse": 4.469570129537868,
+            "mae": 4.082857142857144,
+            "r2": -0.4175195791677253
+          },
+          "semaine_precedente": {
+            "rmse": 3.5884238481937607,
+            "mae": 2.861428571428572,
+            "r2": 0.08629705886015793
+          },
+          "moyenne_24_derniere_mesures": {
+            "rmse": 3.755799325234053,
+            "mae": 3.382857142857143,
+            "r2": -0.0009267902329053168
+          }
+        }
+      },
+      {
+        "origin": "2016-05-20 18:00:00",
+        "train_start": "2016-01-12 18:00:00",
+        "train_end": "2016-05-20 18:00:00",
+        "test_start": "2016-05-21 18:00:00",
+        "test_end": "2016-05-27 18:00:00",
+        "train_rows": 130,
+        "regression": {
+          "rmse": 4.323010746463916,
+          "mae": 3.525233475245778,
+          "r2": -0.3099778408754623
+        },
+        "baseline": {
+          "rmse": 5.895610958283167,
+          "mae": 5.222857142857142,
+          "r2": -1.436402036837717
+        },
+        "comparison_baselines": {
+          "persistance": {
+            "rmse": 7.441278691960714,
+            "mae": 6.41142857142857,
+            "r2": -2.881382641789277
+          },
+          "semaine_precedente": {
+            "rmse": 5.895610958283167,
+            "mae": 5.222857142857142,
+            "r2": -1.436402036837717
+          },
+          "moyenne_24_derniere_mesures": {
+            "rmse": 5.140174746890559,
+            "mae": 4.160714285714286,
+            "r2": -0.8520260301062426
+          }
+        }
+      }
+    ],
+    "metrics": {
+      "regression": {
+        "rmse": 3.981230410544526,
+        "mae": 3.2744267324880045,
+        "r2": -0.007832567175600547
+      },
+      "baseline": {
+        "rmse": 4.0589765306281915,
+        "mae": 3.090952380952381,
+        "r2": -0.047579142468251456
+      },
+      "persistance": {
+        "rmse": 7.730011088515426,
+        "mae": 6.663333333333334,
+        "r2": -2.7993910588374
+      },
+      "semaine_precedente": {
+        "rmse": 4.0589765306281915,
+        "mae": 3.090952380952381,
+        "r2": -0.047579142468251456
+      },
+      "moyenne_24_derniere_mesures": {
+        "rmse": 4.259628548985309,
+        "mae": 3.451765873015873,
+        "r2": -0.15371149774438586
+      },
+      "regression_fold_rmse_mean": 3.9657760400749567,
+      "regression_fold_rmse_std": 0.4292132019380362,
+      "regression_fold_mae_mean": 3.274426732488004,
+      "regression_fold_mae_std": 0.41758774840443674,
+      "baseline_fold_rmse_mean": 3.607421304496684,
+      "baseline_fold_rmse_std": 2.278750318064899,
+      "baseline_fold_mae_mean": 3.090952380952381,
+      "baseline_fold_mae_std": 2.0269129706221207
+    },
+    "predictions": [
+      {
+        "origin": "2016-03-07 18:00:00",
+        "target": "2016-03-08 18:00:00",
+        "actual": 10.18,
+        "predicted": 14.581962917222409,
+        "baseline": 10.98,
+        "predicted_baselines": {
+          "persistance": 22.92,
+          "semaine_precedente": 10.98,
+          "moyenne_24_derniere_mesures": 13.830416666666666
+        }
+      },
+      {
+        "origin": "2016-03-07 18:00:00",
+        "target": "2016-03-09 18:00:00",
+        "actual": 13.26,
+        "predicted": 13.609053563043233,
+        "baseline": 12.68,
+        "predicted_baselines": {
+          "persistance": 22.92,
+          "semaine_precedente": 12.68,
+          "moyenne_24_derniere_mesures": 13.830416666666666
+        }
+      },
+      {
+        "origin": "2016-03-07 18:00:00",
+        "target": "2016-03-10 18:00:00",
+        "actual": 12.07,
+        "predicted": 13.101846989900762,
+        "baseline": 13.6,
+        "predicted_baselines": {
+          "persistance": 22.92,
+          "semaine_precedente": 13.6,
+          "moyenne_24_derniere_mesures": 13.830416666666666
+        }
+      },
+      {
+        "origin": "2016-03-07 18:00:00",
+        "target": "2016-03-11 18:00:00",
+        "actual": 11.9,
+        "predicted": 13.442280092499846,
+        "baseline": 12.67,
+        "predicted_baselines": {
+          "persistance": 22.92,
+          "semaine_precedente": 12.67,
+          "moyenne_24_derniere_mesures": 13.830416666666666
+        }
+      },
+      {
+        "origin": "2016-03-07 18:00:00",
+        "target": "2016-03-12 18:00:00",
+        "actual": 11.73,
+        "predicted": 14.37399980101363,
+        "baseline": 13.33,
+        "predicted_baselines": {
+          "persistance": 22.92,
+          "semaine_precedente": 13.33,
+          "moyenne_24_derniere_mesures": 13.830416666666666
+        }
+      },
+      {
+        "origin": "2016-03-07 18:00:00",
+        "target": "2016-03-13 18:00:00",
+        "actual": 12.58,
+        "predicted": 15.195402171312818,
+        "baseline": 10.21,
+        "predicted_baselines": {
+          "persistance": 22.92,
+          "semaine_precedente": 10.21,
+          "moyenne_24_derniere_mesures": 13.830416666666666
+        }
+      },
+      {
+        "origin": "2016-03-07 18:00:00",
+        "target": "2016-03-14 18:00:00",
+        "actual": 22.25,
+        "predicted": 15.287954465007303,
+        "baseline": 22.92,
+        "predicted_baselines": {
+          "persistance": 22.92,
+          "semaine_precedente": 22.92,
+          "moyenne_24_derniere_mesures": 13.830416666666666
+        }
+      },
+      {
+        "origin": "2016-04-13 18:00:00",
+        "target": "2016-04-14 18:00:00",
+        "actual": 12.84,
+        "predicted": 13.254280182522391,
+        "baseline": 10.67,
+        "predicted_baselines": {
+          "persistance": 16.53,
+          "semaine_precedente": 10.67,
+          "moyenne_24_derniere_mesures": 13.99
+        }
+      },
+      {
+        "origin": "2016-04-13 18:00:00",
+        "target": "2016-04-15 18:00:00",
+        "actual": 18.7,
+        "predicted": 13.311211019150418,
+        "baseline": 18.92,
+        "predicted_baselines": {
+          "persistance": 16.53,
+          "semaine_precedente": 18.92,
+          "moyenne_24_derniere_mesures": 13.99
+        }
+      },
+      {
+        "origin": "2016-04-13 18:00:00",
+        "target": "2016-04-16 18:00:00",
+        "actual": 20.16,
+        "predicted": 14.008545031378599,
+        "baseline": 14.48,
+        "predicted_baselines": {
+          "persistance": 16.53,
+          "semaine_precedente": 14.48,
+          "moyenne_24_derniere_mesures": 13.99
+        }
+      },
+      {
+        "origin": "2016-04-13 18:00:00",
+        "target": "2016-04-17 18:00:00",
+        "actual": 15.35,
+        "predicted": 14.821175484977578,
+        "baseline": 11.37,
+        "predicted_baselines": {
+          "persistance": 16.53,
+          "semaine_precedente": 11.37,
+          "moyenne_24_derniere_mesures": 13.99
+        }
+      },
+      {
+        "origin": "2016-04-13 18:00:00",
+        "target": "2016-04-18 18:00:00",
+        "actual": 10.44,
+        "predicted": 15.137175073746999,
+        "baseline": 11.39,
+        "predicted_baselines": {
+          "persistance": 16.53,
+          "semaine_precedente": 11.39,
+          "moyenne_24_derniere_mesures": 13.99
+        }
+      },
+      {
+        "origin": "2016-04-13 18:00:00",
+        "target": "2016-04-19 18:00:00",
+        "actual": 10.64,
+        "predicted": 14.718589662126595,
+        "baseline": 11.74,
+        "predicted_baselines": {
+          "persistance": 16.53,
+          "semaine_precedente": 11.74,
+          "moyenne_24_derniere_mesures": 13.99
+        }
+      },
+      {
+        "origin": "2016-04-13 18:00:00",
+        "target": "2016-04-20 18:00:00",
+        "actual": 10.6,
+        "predicted": 13.88062260265285,
+        "baseline": 16.53,
+        "predicted_baselines": {
+          "persistance": 16.53,
+          "semaine_precedente": 16.53,
+          "moyenne_24_derniere_mesures": 13.99
+        }
+      },
+      {
+        "origin": "2016-05-20 18:00:00",
+        "target": "2016-05-21 18:00:00",
+        "actual": 21.49,
+        "predicted": 14.821216118144555,
+        "baseline": 16.32,
+        "predicted_baselines": {
+          "persistance": 10.05,
+          "semaine_precedente": 16.32,
+          "moyenne_24_derniere_mesures": 12.975
+        }
+      },
+      {
+        "origin": "2016-05-20 18:00:00",
+        "target": "2016-05-22 18:00:00",
+        "actual": 16.59,
+        "predicted": 14.812708440743512,
+        "baseline": 12.92,
+        "predicted_baselines": {
+          "persistance": 10.05,
+          "semaine_precedente": 12.92,
+          "moyenne_24_derniere_mesures": 12.975
+        }
+      },
+      {
+        "origin": "2016-05-20 18:00:00",
+        "target": "2016-05-23 18:00:00",
+        "actual": 12.12,
+        "predicted": 14.159281161808359,
+        "baseline": 16.29,
+        "predicted_baselines": {
+          "persistance": 10.05,
+          "semaine_precedente": 16.29,
+          "moyenne_24_derniere_mesures": 12.975
+        }
+      },
+      {
+        "origin": "2016-05-20 18:00:00",
+        "target": "2016-05-24 18:00:00",
+        "actual": 13.86,
+        "predicted": 13.35297834986466,
+        "baseline": 9.46,
+        "predicted_baselines": {
+          "persistance": 10.05,
+          "semaine_precedente": 9.46,
+          "moyenne_24_derniere_mesures": 12.975
+        }
+      },
+      {
+        "origin": "2016-05-20 18:00:00",
+        "target": "2016-05-25 18:00:00",
+        "actual": 11.47,
+        "predicted": 13.000962467885984,
+        "baseline": 10.51,
+        "predicted_baselines": {
+          "persistance": 10.05,
+          "semaine_precedente": 10.51,
+          "moyenne_24_derniere_mesures": 12.975
+        }
+      },
+      {
+        "origin": "2016-05-20 18:00:00",
+        "target": "2016-05-26 18:00:00",
+        "actual": 20.58,
+        "predicted": 13.368308654817655,
+        "baseline": 11.46,
+        "predicted_baselines": {
+          "persistance": 10.05,
+          "semaine_precedente": 11.46,
+          "moyenne_24_derniere_mesures": 12.975
+        }
+      },
+      {
+        "origin": "2016-05-20 18:00:00",
+        "target": "2016-05-27 18:00:00",
+        "actual": 19.12,
+        "predicted": 14.17839773940351,
+        "baseline": 10.05,
+        "predicted_baselines": {
+          "persistance": 10.05,
+          "semaine_precedente": 10.05,
+          "moyenne_24_derniere_mesures": 12.975
+        }
+      }
+    ],
+    "unit": "kWh / 24 h",
+    "evaluated_points": 21,
+    "protocol": "Origines successives ; fenêtres de test disjointes ; entraînement croissant."
+  },
+  "actual_available": false,
+  "quality": "evaluated",
+  "quality_warning": null
+}

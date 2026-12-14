@@ -1,0 +1,7 @@
+{
+  "1h": {"label": "Prochaine heure", "steps": 1, "resolution": "hour", "min_train": 168, "folds": 12, "method": "observed", "baseline": "persistence"},
+  "24h": {"label": "24 heures", "steps": 24, "resolution": "hour", "min_train": 336, "folds": 3, "method": "direct_lags", "baseline": "weekly", "max_history": 2160},
+  "7d": {"label": "7 jours", "steps": 7, "resolution": "day", "min_train": 56, "folds": 3, "method": "daily_calendar", "baseline": "weekly"},
+  "30d": {"label": "30 jours", "steps": 30, "resolution": "day", "min_train": 180, "folds": 3, "method": "daily_calendar", "baseline": "weekly"},
+  "1y": {"label": "1 an (365 jours)", "steps": 365, "resolution": "day", "min_train": 1095, "folds": 3, "method": "annual_calendar", "baseline": "weekly"}
+}

@@ -1,0 +1,40 @@
+body {
+  background-color: #100916;
+  background-image:
+    linear-gradient(115deg, rgba(14, 8, 21, .47), rgba(20, 11, 29, .34) 55%, rgba(11, 6, 18, .55)),
+    url('/assets/interior-background.png');
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+.landing, .content {
+  background: linear-gradient(130deg, rgba(34, 23, 45, .56), rgba(49, 31, 64, .50));
+  border-color: rgba(230, 214, 244, .25);
+  -webkit-backdrop-filter: blur(20px);
+  backdrop-filter: blur(20px);
+}
+
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .landing, .content { background: rgba(35, 22, 46, .93); }
+}
+
+.logo-icon, .logo-icon img {
+  display: block;
+  width: 42px;
+  height: 42px;
+  background: transparent;
+  border-radius: 13px;
+}
+
+@media (max-width: 700px) {
+  body { background-attachment: scroll; }
+  .logo-icon, .logo-icon img { width: 35px; height: 35px; }
+  .landing, .content { background: rgba(36, 23, 47, .64); }
+}
+
+@media (max-width: 700px) {
+  @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+    .landing, .content { background: rgba(35, 22, 46, .95); }
+  }
+}

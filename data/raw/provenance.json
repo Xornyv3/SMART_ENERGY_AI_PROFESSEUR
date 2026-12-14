@@ -1,0 +1,10 @@
+{
+  "source": "https://archive.ics.uci.edu/dataset/374/appliances-energy-prediction",
+  "download_url": "https://archive.ics.uci.edu/static/public/374/appliances+energy+prediction.zip",
+  "doi": "10.24432/C5VC8G",
+  "citation": "Candanedo, L. (2017). Appliances Energy Prediction. UCI Machine Learning Repository.",
+  "license": "CC BY 4.0",
+  "retrieved_utc": "2026-12-02T00:11:22.614082+00:00",
+  "archive_sha256": "2fccf354445d886e7917620b0195db1f3e3e34d5a067a93b844694a4c561255a",
+  "csv_sha256": "2820bf712ad0275cb18b85a05250926100d8e65ebb9f4d2d016ca91ea152a25d"
+}
