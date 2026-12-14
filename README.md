@@ -1,4 +1,4 @@
-# Smart Energy AI — version horaire
+# Smart Energy AI
 
 Projet académique de prévision et d'analyse de la consommation électrique. Chaque mesure représente l'énergie consommée pendant une heure en Wh. Les dates indiquent la fin de cette heure.
 
