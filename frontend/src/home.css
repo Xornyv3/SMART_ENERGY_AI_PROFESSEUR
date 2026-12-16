@@ -1,5 +1,6 @@
 .landing { overflow: hidden; }
-.home-intro { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(250px, .65fr); gap: clamp(28px, 6vw, 90px); align-items: start; padding: clamp(54px, 7vw, 104px) clamp(26px, 6vw, 84px) clamp(58px, 7vw, 100px); }
+.home-intro { display: block; align-items: start; padding: clamp(54px, 7vw, 104px) clamp(26px, 6vw, 84px) clamp(58px, 7vw, 100px); }
+.home-intro-copy { max-width: 900px; }
 .home-section-label { color: #c4a9ed; font-size: .76rem; font-weight: 700; letter-spacing: .06em; margin: 0 0 1.1rem; }
 .home-intro h1 { max-width: 760px; margin: 0; font-size: clamp(2.45rem, 4.5vw, 4.4rem); line-height: 1.1; letter-spacing: -.055em; }
 .home-lead { max-width: 610px; margin: 1.6rem 0 0; color: #ddd1e7; font-size: clamp(1rem, 1.15vw, 1.12rem); line-height: 1.75; }
@@ -9,11 +10,6 @@
 .project-credit span { color:#c4b6cf; font-size:.72rem; line-height:1.5; }
 .home-actions { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; margin-top: 2rem; }
 .home-format { margin: 1.7rem 0 0; color: #c0b2c9; font-size: .82rem; line-height: 1.5; }
-.home-intro-aside { border-top: 0; padding-top: 34px; align-self:start; display:flex; flex-direction:column; justify-content:flex-start; align-items:center; text-align:center; }
-.home-intro-logo { display:block; width:clamp(260px,20vw,330px); height:auto; margin:0 0 2.25rem; filter:drop-shadow(0 18px 30px rgba(8,4,18,.28)); }
-.home-intro-aside .home-section-label { margin-bottom:.8rem; }
-.home-intro-aside > p:not(.home-section-label) { color: #f1e9f6; font-family: Manrope, sans-serif; font-size: clamp(1.05rem, 1.35vw, 1.28rem); line-height: 1.55; margin: 0 0 1.1rem; }
-.home-intro-aside span { color: #c4b6cf; font-size: .8rem; }
 .home-context, .home-analysis, .home-start { margin: 0 clamp(26px, 6vw, 84px); border-top: 1px solid rgba(230, 216, 245, .16); }
 .home-context { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(30px, 5vw, 72px); align-items: center; padding: clamp(50px, 6vw, 86px) 0; }
 .home-context-image { position: relative; min-width: 0; overflow: hidden; border: 1px solid rgba(230, 216, 245, .2); border-radius: 18px; background: #251a31; }
@@ -32,7 +28,7 @@
 .project-step-number { font-family:Manrope,sans-serif; color:#c5a7e0; font-size:28px; line-height:1.2; }
 .project-steps h3 { font-size:17px; margin:0 0 12px; }
 .project-steps p { color:#cbbcd6; font-size:14px; line-height:1.8; margin:0; }
-@media(max-width:650px) { .project-steps { grid-template-columns:1fr; gap:24px; } .project-credit { align-items:flex-start; } .home-intro-logo { display:none; } }
+@media(max-width:650px) { .project-steps { grid-template-columns:1fr; gap:24px; } .project-credit { align-items:flex-start; } }
 .home-analysis-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 2.2rem; }
 .home-analysis-grid article { min-height: 220px; padding: 25px; border: 1px solid rgba(231, 215, 250, .14); border-radius: 14px; background: rgba(31, 20, 42, .5); }
 .home-analysis-method { display: block; color: #c4a9ed; font-size: .78rem; font-weight: 600; line-height: 1.45; }
@@ -49,5 +45,5 @@
 .card-label, .upload-format { color: #c4a9ed; font-size: .78rem; font-weight: 600; line-height: 1.45; }
 .upload-format { display: inline-block; margin: 0 0 1.1rem; letter-spacing: .08em; }
 .about-grid .card-label { margin: 0 0 1rem; }
-@media (max-width: 900px) { .home-intro { grid-template-columns: 1fr; gap: 40px; }.home-intro-aside { display:none; max-width:620px; }.home-intro-logo { display:none; }.home-analysis-grid { grid-template-columns: 1fr; }.home-analysis-grid article { min-height: 0; } }
+@media (max-width: 900px) { .home-intro { display:block; }.home-analysis-grid { grid-template-columns: 1fr; }.home-analysis-grid article { min-height: 0; } }
 @media (max-width: 650px) { .home-intro { padding: 48px 24px 55px; }.home-intro h1 { font-size: clamp(2.2rem, 9vw, 3.2rem); }.home-context, .home-analysis, .home-start { margin-left: 24px; margin-right: 24px; }.home-context { grid-template-columns: 1fr; gap: 30px; padding: 48px 0; }.home-context-image img { aspect-ratio: 1.35; }.home-analysis { padding: 48px 0; }.home-start { align-items: flex-start; flex-direction: column; padding: 42px 0 48px; }.home-actions { align-items: stretch; flex-direction: column; }.home-actions .btn { width: 100%; }.home-analysis-grid { margin-top: 1.5rem; } }
