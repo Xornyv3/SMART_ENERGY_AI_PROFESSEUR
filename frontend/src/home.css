@@ -1,6 +1,6 @@
 .landing { overflow: hidden; }
 .home-intro { display: block; align-items: start; padding: clamp(54px, 7vw, 104px) clamp(26px, 6vw, 84px) clamp(58px, 7vw, 100px); }
-.home-intro-copy { max-width: 900px; }
+.home-intro-copy { max-width: 900px; margin-inline: auto; }
 .home-section-label { color: #c4a9ed; font-size: .76rem; font-weight: 700; letter-spacing: .06em; margin: 0 0 1.1rem; }
 .home-intro h1 { max-width: 760px; margin: 0; font-size: clamp(2.45rem, 4.5vw, 4.4rem); line-height: 1.1; letter-spacing: -.055em; }
 .home-lead { max-width: 610px; margin: 1.6rem 0 0; color: #ddd1e7; font-size: clamp(1rem, 1.15vw, 1.12rem); line-height: 1.75; }
